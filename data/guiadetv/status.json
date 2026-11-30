@@ -1,0 +1,13 @@
+{
+  "source": "https://www.guiadetv.com",
+  "sourceUpdatedAt": 1796079266114,
+  "channels": 121,
+  "fresh": 121,
+  "programmes": 13791,
+  "failedChannels": [
+    {
+      "id": "REDE_FAMILIA",
+      "error": "No published programmes found"
+    }
+  ]
+}

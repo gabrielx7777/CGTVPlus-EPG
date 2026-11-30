@@ -17,12 +17,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/collect.mjs
+      - run: node --test tests/*.test.mjs
+      - run: node scripts/collect-guiadetv.mjs
       - name: Salvar horários atualizados
         run: |
           git add data/
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "CGTV Guide"
           git config user.email "gabrielx7777@users.noreply.github.com"
-          git commit -m "Atualizar programação do MeuGuia"
+          git commit -m "Atualizar programação do Guia de TV"
           git push
