@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/*.test.mjs
-      - run: node scripts/collect-guiadetv.mjs
+      - run: node scripts/refresh.mjs
       - name: Salvar horários atualizados
         run: |
           git add data/
