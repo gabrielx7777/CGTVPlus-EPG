@@ -1,13 +1,10 @@
 {
   "source": "https://www.guiadetv.com",
-  "sourceUpdatedAt": 1796275565798,
+  "fallbackSource": "https://meuguia.tv",
+  "sourceUpdatedAt": 1796276046846,
   "channels": 121,
   "fresh": 121,
   "programmes": 15695,
-  "failedChannels": [
-    {
-      "id": "REDE_FAMILIA",
-      "error": "No published programmes found"
-    }
-  ]
+  "restoredChannels": [],
+  "unavailableChannels": []
 }

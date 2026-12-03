@@ -609,7 +609,6 @@
 <programme channel="meuguia:BAN" start="20261206023000 +0000" stop="20261206043000 +0000"><title lang="pt">SFT - MMA</title><category lang="pt">Esporte/Luta</category></programme>
 <programme channel="meuguia:BAN" start="20261206043000 +0000" stop="20261206053000 +0000"><title lang="pt">BWF - Luta Livre</title><category lang="pt">Esporte/Luta</category></programme>
 <programme channel="meuguia:BAN" start="20261206053000 +0000" stop="20261206061500 +0000"><title lang="pt">Cine Privé: Consultas Íntimas 4</title><category lang="pt">Filme/Erótico</category></programme>
-<programme channel="meuguia:NEW" start="20261203043000 +0000" stop="20261203053000 +0000"><title lang="pt">Jornal da Band</title><category lang="pt">Jornalismo/Informativo</category></programme>
 <programme channel="meuguia:NEW" start="20261203053000 +0000" stop="20261203060000 +0000"><title lang="pt">Bandnews Empresas</title><category lang="pt">Jornalismo/Informativo</category></programme>
 <programme channel="meuguia:NEW" start="20261203060000 +0000" stop="20261203080000 +0000"><title lang="pt">Edição da Noite</title><category lang="pt">Jornalismo/Informativo</category></programme>
 <programme channel="meuguia:NEW" start="20261203080000 +0000" stop="20261203083000 +0000"><title lang="pt">Jornal Terraviva</title><category lang="pt">Jornalismo/Informativo</category></programme>
@@ -752,7 +751,6 @@
 <programme channel="meuguia:BSP" start="20261206004500 +0000" stop="20261206030000 +0000"><title lang="pt">VT - Boca Juniors x Platense</title><category lang="pt">Esporte/Futebol</category></programme>
 <programme channel="meuguia:BSP" start="20261206030000 +0000" stop="20261206034500 +0000"><title lang="pt">Mundo PBR</title><category lang="pt">Esporte/Rodeio</category></programme>
 <programme channel="meuguia:BSP" start="20261206034500 +0000" stop="20261206054500 +0000"><title lang="pt">Amistoso Natal Sem Fome: Amigos do Narciso x Amigos do Gabigol - VT</title><category lang="pt">Esporte/Futebol</category></programme>
-<programme channel="meuguia:BBC" start="20261203050000 +0000" stop="20261203053000 +0000"><title lang="pt">BBC News</title><category lang="pt">Jornalismo/Informativo</category></programme>
 <programme channel="meuguia:BBC" start="20261203053000 +0000" stop="20261203060000 +0000"><title lang="pt">Business Today</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:BBC" start="20261203060000 +0000" stop="20261203063000 +0000"><title lang="pt">BBC News</title><category lang="pt">Jornalismo/Informativo</category></programme>
 <programme channel="meuguia:BBC" start="20261203063000 +0000" stop="20261203070000 +0000"><title lang="pt">Business Today</title><category lang="pt">Variedades/Diversos</category></programme>
@@ -2512,7 +2510,6 @@
 <programme channel="meuguia:ESP" start="20261206033000 +0000" stop="20261206043000 +0000"><title lang="pt">Ecos da Sulamericana</title><category lang="pt">Documentário/Esportivo</category></programme>
 <programme channel="meuguia:ESP" start="20261206043000 +0000" stop="20261206050000 +0000"><title lang="pt">Clássicos ESPN</title><category lang="pt">Esporte/Diversos</category></programme>
 <programme channel="meuguia:ESP" start="20261206050000 +0000" stop="20261206070000 +0000"><title lang="pt">VT - Bologna x Roma</title><category lang="pt">Esporte/Futebol</category></programme>
-<programme channel="meuguia:ES2" start="20261203043000 +0000" stop="20261203053000 +0000"><title lang="pt">Ecos do Tênis 2026</title><category lang="pt">Esporte/Tênis</category></programme>
 <programme channel="meuguia:ES2" start="20261203053000 +0000" stop="20261203063000 +0000"><title lang="pt">Sportscenter</title><category lang="pt">Jornalismo/Esportivo</category></programme>
 <programme channel="meuguia:ES2" start="20261203063000 +0000" stop="20261203070000 +0000"><title lang="pt">NBA Action</title><category lang="pt">Esporte/Basquete</category></programme>
 <programme channel="meuguia:ES2" start="20261203070000 +0000" stop="20261203090000 +0000"><title lang="pt">VT - Chelsea x Crystal Palace</title><category lang="pt">Esporte/Futebol</category></programme>
@@ -2566,7 +2563,6 @@
 <programme channel="meuguia:ES2" start="20261206023000 +0000" stop="20261206033000 +0000"><title lang="pt">Ecos do Tênis 2026</title><category lang="pt">Esporte/Tênis</category></programme>
 <programme channel="meuguia:ES2" start="20261206033000 +0000" stop="20261206043000 +0000"><title lang="pt">Sportscenter</title><category lang="pt">Jornalismo/Esportivo</category></programme>
 <programme channel="meuguia:ES2" start="20261206043000 +0000" stop="20261206063000 +0000"><title lang="pt">VT - Frosinone x Internazionale</title><category lang="pt">Esporte/Futebol</category></programme>
-<programme channel="meuguia:ES3" start="20261203041500 +0000" stop="20261203053000 +0000"><title lang="pt">Sportscenter Americano - Ao Vivo</title><category lang="pt">Jornalismo/Esportivo</category></programme>
 <programme channel="meuguia:ES3" start="20261203053000 +0000" stop="20261203063000 +0000"><title lang="pt">Sportscenter Americano - Ao Vivo</title><category lang="pt">Jornalismo/Esportivo</category></programme>
 <programme channel="meuguia:ES3" start="20261203063000 +0000" stop="20261203073000 +0000"><title lang="pt">Sportscenter Americano - Ao Vivo</title><category lang="pt">Jornalismo/Esportivo</category></programme>
 <programme channel="meuguia:ES3" start="20261203073000 +0000" stop="20261203100000 +0000"><title lang="pt">VT - ESPN Knockout: Joel Mafauad x Cristian Ayala</title><category lang="pt">Esporte/Boxe</category></programme>
@@ -2817,7 +2813,6 @@
 <programme channel="meuguia:BRA" start="20261206010000 +0000" stop="20261206025000 +0000"><title lang="pt">Inverno da Alma</title><category lang="pt">Filme/Drama</category></programme>
 <programme channel="meuguia:BRA" start="20261206025000 +0000" stop="20261206044000 +0000"><title lang="pt">My Zoé</title><category lang="pt">Filme/Drama</category></programme>
 <programme channel="meuguia:BRA" start="20261206044000 +0000" stop="20261206070500 +0000"><title lang="pt">A Gala Das Moedas Amarelas</title><category lang="pt">Espetáculo/Musical</category></programme>
-<programme channel="meuguia:FUT" start="20261203051500 +0000" stop="20261203053000 +0000"><title lang="pt">E Aí, Professora?</title><category lang="pt">Séries/Diversos</category></programme>
 <programme channel="meuguia:FUT" start="20261203053000 +0000" stop="20261203060000 +0000"><title lang="pt">Incluidos: Trabalhando Sem Preconceitos</title><category lang="pt">Séries/Documentário</category></programme>
 <programme channel="meuguia:FUT" start="20261203060000 +0000" stop="20261203063000 +0000"><title lang="pt">Aprender Sem Fim</title><category lang="pt">Séries/Comportamento</category></programme>
 <programme channel="meuguia:FUT" start="20261203063000 +0000" stop="20261203070000 +0000"><title lang="pt">Natureza Forte</title><category lang="pt">Séries/Documentário</category></programme>
@@ -4848,7 +4843,6 @@
 <programme channel="meuguia:SBT" start="20261206031500 +0000" stop="20261206041500 +0000"><title lang="pt">Programa do João</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:SBT" start="20261206041500 +0000" stop="20261206053000 +0000"><title lang="pt">Sabadão de Todos</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:SBT" start="20261206053000 +0000" stop="20261206090000 +0000"><title lang="pt">SBT Notícias</title><category lang="pt">Jornalismo/Informativo</category></programme>
-<programme channel="meuguia:SIC" start="20261203051500 +0000" stop="20261203053000 +0000"><title lang="pt">Boa Cama Boa Mesa</title><category lang="pt">Variedades/Talk Show</category></programme>
 <programme channel="meuguia:SIC" start="20261203053000 +0000" stop="20261203060000 +0000"><title lang="pt">Primeira Página</title><category lang="pt">Variedades/Informativo</category></programme>
 <programme channel="meuguia:SIC" start="20261203060000 +0000" stop="20261203093000 +0000"><title lang="pt">Edição da Manhã</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:SIC" start="20261203093000 +0000" stop="20261203094500 +0000"><title lang="pt">Boa Cama Boa Mesa</title><category lang="pt">Variedades/Talk Show</category></programme>
@@ -5802,7 +5796,6 @@
 <programme channel="meuguia:TRV" start="20261206032500 +0000" stop="20261206040900 +0000"><title lang="pt">Meu Grande Casamento Cigano</title><category lang="pt">Séries/Comportamento</category></programme>
 <programme channel="meuguia:TRV" start="20261206040900 +0000" stop="20261206051500 +0000"><title lang="pt">Amor Fora das Grades</title><category lang="pt">Séries/Reality Show</category></programme>
 <programme channel="meuguia:TRV" start="20261206051500 +0000" stop="20261206062100 +0000"><title lang="pt">Amor Fora das Grades</title><category lang="pt">Séries/Reality Show</category></programme>
-<programme channel="meuguia:TNT" start="20261203050800 +0000" stop="20261203053200 +0000"><title lang="pt">Um Maluco no Pedaço</title><category lang="pt">Séries/Humor</category></programme>
 <programme channel="meuguia:TNT" start="20261203053200 +0000" stop="20261203055600 +0000"><title lang="pt">Um Maluco no Pedaço</title><category lang="pt">Séries/Humor</category></programme>
 <programme channel="meuguia:TNT" start="20261203055600 +0000" stop="20261203062000 +0000"><title lang="pt">Um Maluco no Pedaço</title><category lang="pt">Séries/Humor</category></programme>
 <programme channel="meuguia:TNT" start="20261203062000 +0000" stop="20261203092900 +0000"><title lang="pt">Besouro Azul</title><category lang="pt">Filme/Ação</category></programme>
@@ -6194,6 +6187,7 @@
 <programme channel="meuguia:TRB" start="20261206051500 +0000" stop="20261206051700 +0000"><title lang="pt">Dicas Do Travel</title><category lang="pt">Variedades/Viagem</category></programme>
 <programme channel="meuguia:TRB" start="20261206051700 +0000" stop="20261206052200 +0000"><title lang="pt">Dicas Do Travel</title><category lang="pt">Variedades/Viagem</category></programme>
 <programme channel="meuguia:TRB" start="20261206052200 +0000" stop="20261206053200 +0000"><title lang="pt">Dicas Do Travel</title><category lang="pt">Variedades/Viagem</category></programme>
+<programme channel="meuguia:TRB" start="20261206053200 +0000" stop="20261206053700 +0000"><title lang="pt">Top 5 Travel</title><category lang="pt">Variedades/Viagem</category></programme>
 <programme channel="meuguia:TAP" start="20261203023000 +0000" stop="20261203060000 +0000"><title lang="pt">Medalhão.com</title><category lang="pt">Variedades/Televendas</category></programme>
 <programme channel="meuguia:TAP" start="20261203060000 +0000" stop="20261203063000 +0000"><title lang="pt">Terço de Aparecida</title><category lang="pt">Variedades/Religião</category></programme>
 <programme channel="meuguia:TAP" start="20261203063000 +0000" stop="20261203080000 +0000"><title lang="pt">Família dos Devotos</title><category lang="pt">Variedades/Religião</category></programme>
@@ -6275,7 +6269,6 @@
 <programme channel="meuguia:TAP" start="20261205223000 +0000" stop="20261205233000 +0000"><title lang="pt">Canções de Ouro</title><category lang="pt">Variedades/Musical</category></programme>
 <programme channel="meuguia:TAP" start="20261205233000 +0000" stop="20261206023000 +0000"><title lang="pt">Terra da Padroeira</title><category lang="pt">Variedades/Musical</category></programme>
 <programme channel="meuguia:TAP" start="20261206023000 +0000" stop="20261206060000 +0000"><title lang="pt">Medalhão.com</title><category lang="pt">Variedades/Televendas</category></programme>
-<programme channel="meuguia:TED" start="20261203043000 +0000" stop="20261203053000 +0000"><title lang="pt">Um Milagre</title><category lang="pt">Séries/Drama</category></programme>
 <programme channel="meuguia:TED" start="20261203053000 +0000" stop="20261203060000 +0000"><title lang="pt">Mar Brasil</title><category lang="pt">Documentário/Diversos</category></programme>
 <programme channel="meuguia:TED" start="20261203060000 +0000" stop="20261203063000 +0000"><title lang="pt">Energia no Brasil</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:TED" start="20261203063000 +0000" stop="20261203073000 +0000"><title lang="pt">Rumo ao Maravilhoso</title><category lang="pt">Séries/Drama</category></programme>
@@ -6974,7 +6967,6 @@
 <programme channel="meuguia:SEN" start="20261206013000 +0000" stop="20261206030000 +0000"><title lang="pt">Senadoc</title><category lang="pt">Documentário/Diversos</category></programme>
 <programme channel="meuguia:SEN" start="20261206030000 +0000" stop="20261206043500 +0000"><title lang="pt">Senadoc: Crônica da Demolição</title><category lang="pt">Documentário/Diversos</category></programme>
 <programme channel="meuguia:SEN" start="20261206043500 +0000" stop="20261206053700 +0000"><title lang="pt">Senadoc: Cleo</title><category lang="pt">Documentário/Diversos</category></programme>
-<programme channel="meuguia:TV5" start="20261203035700 +0000" stop="20261203053300 +0000"><title lang="pt">Meurtres Dans Le Cantal</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:TV5" start="20261203053300 +0000" stop="20261203055800 +0000"><title lang="pt">6h Info</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:TV5" start="20261203055800 +0000" stop="20261203070500 +0000"><title lang="pt">C Dans L&apos;air</title><category lang="pt">Variedades/Diversos</category></programme>
 <programme channel="meuguia:TV5" start="20261203070500 +0000" stop="20261203074700 +0000"><title lang="pt">En Haute Mer</title><category lang="pt">Variedades/Diversos</category></programme>
