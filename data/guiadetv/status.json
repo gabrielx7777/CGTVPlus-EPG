@@ -1,10 +1,12 @@
 {
   "source": "https://www.guiadetv.com",
   "fallbackSource": "https://meuguia.tv",
-  "sourceUpdatedAt": 1796423434199,
-  "channels": 121,
+  "sourceUpdatedAt": 1796471817515,
+  "channels": 120,
   "fresh": 72,
-  "programmes": 13749,
+  "programmes": 13249,
   "restoredChannels": [],
-  "unavailableChannels": []
+  "unavailableChannels": [
+    "BOX_KIDS"
+  ]
 }
