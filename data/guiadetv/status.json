@@ -1,10 +1,12 @@
 {
   "source": "https://www.guiadetv.com",
   "fallbackSource": "https://meuguia.tv",
-  "sourceUpdatedAt": 1797460718411,
+  "sourceUpdatedAt": 1797501012675,
   "channels": 72,
   "fresh": 72,
-  "programmes": 6151,
-  "restoredChannels": [],
+  "programmes": 6149,
+  "restoredChannels": [
+    "WOOHOO"
+  ],
   "unavailableChannels": []
 }
