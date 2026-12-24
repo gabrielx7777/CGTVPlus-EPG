@@ -1,11 +1,11 @@
 {
-  "sourceUpdatedAt": 1798058469287,
+  "sourceUpdatedAt": 1798107751089,
   "channels": 89,
   "fresh": 89,
-  "programmes": 7547,
+  "programmes": 7395,
   "failedChannels": [
     "CAR",
-    "DIK",
-    "TOC"
+    "TOC",
+    "DIK"
   ]
 }
